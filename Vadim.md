@@ -1,1 +1,1 @@
-Windows XP (stylised as WinXP)
+Windows XP (stylised as WinXP) is an operating system created by Microsoft. It is one of the first major releases in the Windows NT line. Windows XP's support ended in 2014. Many people wish Windows XP was still in wide use today.
