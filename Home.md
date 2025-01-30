@@ -10,4 +10,4 @@ Page 2 - [[Windows 7|https://github.com/rainejn/Team-Wiki/wiki/Windows-7-(By-Tho
 
 Page 3 - [[Windows XP|https://github.com/rainejn/Team-Wiki/wiki/Windows-XP-article-by-Vadim]]
 
-Page 4 - [[Windows 98|https://github.com/rainejn/Team-Wiki/wiki/Raine]]
+Page 4 - [[Windows 98|https://github.com/rainejn/Team-Wiki/wiki/Windows-98-(Raine)]]
