@@ -1,11 +1,11 @@
 Welcome to the Washington Wizards wiki!
 <br><br>
-The Evolution of Microsoft Windows
+The Evolution of Microsoft Windows (from newest to oldest)
 <br><br>
 Table of Contents:
-<br>
-Page 1 - [[Raine|https://github.com/rainejn/Team-Wiki/wiki/Raine]]
+<br><br>
+Page 1 - [[Calvin|https://github.com/rainejn/Team-Wiki/wiki/Calvin]]
 
-Page 2 - [[Calvin|https://github.com/rainejn/Team-Wiki/wiki/Calvin]]
+Page 3 - [[Vadim|https://github.com/rainejn/Team-Wiki/wiki/Vadim]]
 
-
+Page 4 - [[Raine|https://github.com/rainejn/Team-Wiki/wiki/Raine]]
