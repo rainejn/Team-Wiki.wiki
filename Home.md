@@ -4,7 +4,7 @@ The Evolution of Microsoft Windows (from newest to oldest)
 <br><br>
 Table of Contents:
 <br><br>
-Page 1 - [[Calvin (Windows 10)|https://github.com/rainejn/Team-Wiki/wiki/Calvin]]
+Page 1 - [[Calvin|https://github.com/rainejn/Team-Wiki/wiki/Calvin]]
 
 Page 3 - [[Windows XP|https://github.com/rainejn/Team-Wiki/wiki/Windows-XP-article-by-Vadim]]
 
