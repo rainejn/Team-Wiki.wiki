@@ -6,6 +6,6 @@ Table of Contents:
 <br><br>
 Page 1 - [[Calvin (Windows 10)|https://github.com/rainejn/Team-Wiki/wiki/Calvin]]
 
-Page 3 - [[Vadim (Windows XP)|https://github.com/rainejn/Team-Wiki/wiki/Vadim]]
+Page 3 - [[Windows XP|https://github.com/rainejn/Team-Wiki/wiki/Vadim]]
 
 Page 4 - [[Raine (Windows 98)|https://github.com/rainejn/Team-Wiki/wiki/Raine]]
